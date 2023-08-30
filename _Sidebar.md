@@ -1,3 +1,3 @@
 - [Home](https://github.com/MadLadSquad/UntitledImGuiTheme/wiki/Home)
 - [Theme format](https://github.com/MadLadSquad/UntitledImGuiTheme/wiki/Theme-format)
-- Using the library
+- [Using the library](https://github.com/MadLadSquad/UntitledImGuiTheme/wiki/Using-the-library)
