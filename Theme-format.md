@@ -1,4 +1,5 @@
 The theme format is simple YAML that uses truncated names from the dear imgui `ImGuiStyleVar_` and `ImGuiCol_`  enums. The name and type conversion uses the following algorithm:
+
 1. Remove prefixes from the enum member, like `ImGuiStyleVar_` and `ImGuiCol_`
 1. Set the value to its type, colours use arrays with 4 members, style variables can be floats or arrays with 2 members
 
