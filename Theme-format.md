@@ -1,10 +1,11 @@
-The theme format is simple YAML that uses truncated names from the dear imgui `ImGuiStyleVar_` and `ImGuiCol_`  enums. The name and type conversion uses the following algorithm:
+The theme format is simple YAML that uses truncated names from the dear imgui `ImGuiStyleVar_` and `ImGuiCol_` enums. 
+The name and type conversion uses the following algorithm:
 
 1. Remove prefixes from the enum member, like `ImGuiStyleVar_` and `ImGuiCol_`
 1. Set the value to its type, colours use arrays with 4 members, style variables can be floats or arrays with 2 members
 
 ## Example config
-This is an example config containing all variables that we let you modify. This is the default classic dark dear imgui colourscheme:
+This is an example config containing all variables that we let you modify. This is the default classic dark dear imgui colour scheme:
 ```yaml
 Text:                     [ 1.00, 1.00, 1.00, 1.00  ]
 TextDisabled":            [ 0.50, 0.50, 0.50, 1.00  ]

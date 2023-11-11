@@ -1,12 +1,14 @@
 ## Compiling the library
-To compile the library, make sure that `imgui.h` is set correctly in your include path so that it can be included like this:
+To compile the library, make sure that `imgui.h` is set correctly in your include path so that it can be included 
+like this:
 ```cpp
 #include <imgui.h>
 ```
 
 Then, you can statically compile `UTheme.cpp` and `UTheme.hpp` into your project.
 
-The library uses the [yaml-cpp](https://github.com/jbeder/yaml-cpp) library to read YAML. If you don't use it already, you can easily use the git submodule under the `yaml-cpp` folder.
+The library uses the [yaml-cpp](https://github.com/jbeder/yaml-cpp) library to read YAML. 
+If you don't use it already, you can easily use the git submodule under the `yaml-cpp` folder.
 
 After all that setup is finished, include the `UTheme.hpp` header into one of your files and start using the library.
 
