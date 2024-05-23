@@ -91,4 +91,10 @@ SeparatorTextBorderSize:  3
 SeparatorTextAlign:       [ 0, 0.5 ]
 SeparatorTextPadding:     [ 20, 3 ]
 DockingSeparatorSize:     2
+DestructiveColor:         [ 0.753, 0.110, 0.157, 1.0 ]
+DestructiveColorActive:   [ 0.972, 0.894, 0.360, 1.0 ]
+SuccessColor:             [ 0.149, 0.625, 0.412, 1.0 ]
+SuccessColorActive:       [ 0.560, 0.941, 0.643, 1.0 ]
+WarningColor:             [ 0.804, 0.576, 0.035, 1.0 ]
+WarningColorActive:       [ 0.972, 0.894, 0.360, 1.0 ]
 ```
