@@ -1,6 +1,5 @@
 ## Compiling the library
-To compile the library, make sure that `imgui.h` is set correctly in your include path so that it can be included 
-like this:
+To compile the library, make sure that `imgui.h` is set correctly in your include path, so that it can be included like this:
 ```cpp
 #include <imgui.h>
 ```

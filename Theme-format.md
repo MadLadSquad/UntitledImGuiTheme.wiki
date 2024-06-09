@@ -1,10 +1,10 @@
-The theme format is simple YAML that uses truncated names from the dear imgui `ImGuiStyleVar_` and `ImGuiCol_` enums. 
+The theme format is a simple YAML file, that uses truncated names from the dear imgui `ImGuiStyleVar_` and `ImGuiCol_` enums. 
 The name and type conversion uses the following algorithm:
 
 1. Remove prefixes from the enum member, like `ImGuiStyleVar_` and `ImGuiCol_`
 1. Set the value to its type, colours use arrays with 4 members, style variables can be floats or arrays with 2 members
 
-It also has optional variable for Warning, Success and Destructive semantic colours.
+It also has optional variables for semantic colours like Warning, Success and Destructive colours.
 
 ## Example config
 This is an example config containing all variables that we let you modify. This is the default classic dark dear imgui colour scheme:
