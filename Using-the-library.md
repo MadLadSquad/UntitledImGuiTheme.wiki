@@ -4,7 +4,9 @@ To compile the library, make sure that `imgui.h` is set correctly in your includ
 #include <imgui.h>
 ```
 
-Then, you can statically compile `UTheme.cpp` and `UTheme.hpp` into your project.
+Then, you can statically compile `UTheme.cpp`, `Common.h` and `UTheme.hpp` into your project.
+
+Additionally, we also provide a C API under the `C` folder. To use it, statically compile `C/CUTheme.cpp` and `C/CUTheme.h`.
 
 The library uses the [yaml-cpp](https://github.com/jbeder/yaml-cpp) library to read YAML. 
 If you don't use it already, you can easily use the git submodule under the `yaml-cpp` folder.
