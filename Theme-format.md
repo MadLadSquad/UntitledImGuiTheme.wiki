@@ -7,6 +7,10 @@ The name and type conversion uses the following algorithm:
 It also has optional variables for semantic colours like Warning, Success and Destructive colours.
 
 ## Example config
+
+> [!CAUTION]
+> Additional keys may be supported depending on changes to the internals of the dear imgui library
+
 This is an example config containing all variables that we let you modify. This is the default classic dark dear imgui colour scheme:
 ```yaml
 Text:                     [ 1.00, 1.00, 1.00, 1.00  ]
