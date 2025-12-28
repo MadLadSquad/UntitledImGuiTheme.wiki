@@ -8,8 +8,8 @@ Then, you can statically compile `UTheme.cpp`, `Common.h` and `UTheme.hpp` into 
 
 Additionally, we also provide a C API under the `C` folder. To use it, statically compile `C/CUTheme.cpp` and `C/CUTheme.h`.
 
-The library uses the [yaml-cpp](https://github.com/jbeder/yaml-cpp) library to read YAML. 
-If you don't use it already, you can easily use the git submodule under the `yaml-cpp` folder.
+The library uses the [rapidyaml](https://github.com/biojppm/rapidyaml) library to read YAML. 
+If you don't use it already, you can easily use the git submodule under the `rapidyaml` folder.
 
 After all that setup is finished, include the `UTheme.hpp` header into one of your files and start using the library.
 
