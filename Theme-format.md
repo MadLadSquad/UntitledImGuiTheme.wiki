@@ -9,7 +9,7 @@ It also has optional variables for semantic colours like Warning, Success and De
 ## Example config
 
 > [!CAUTION]
-> Additional keys may be supported depending on changes to the internals of the dear imgui library
+> This example could be out of date, due to possible changes in the internals of the dear imgui library. Additional keys may be available.
 
 This is an example config containing all variables that we let you modify. This is the default classic dark dear imgui colour scheme:
 ```yaml
