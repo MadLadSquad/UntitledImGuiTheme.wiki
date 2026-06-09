@@ -1,4 +1,4 @@
-The theme format is a simple YAML file, that uses truncated names from the dear imgui `ImGuiStyleVar_` and `ImGuiCol_` enums. 
+The theme format is a simple YAML file that uses truncated names from the dear imgui `ImGuiStyleVar_` and `ImGuiCol_` enums.
 The name and type conversion uses the following algorithm:
 
 1. Remove prefixes from the enum member, like `ImGuiStyleVar_` and `ImGuiCol_`
