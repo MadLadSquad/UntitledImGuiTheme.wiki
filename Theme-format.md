@@ -32,6 +32,7 @@ ScrollbarGrab:            [ 0.31, 0.31, 0.31, 1.00  ]
 ScrollbarGrabHovered:     [ 0.41, 0.41, 0.41, 1.00  ]
 ScrollbarGrabActive:      [ 0.51, 0.51, 0.51, 1.00  ]
 CheckMark:                [ 0.26, 0.59, 0.98, 1.00  ]
+CheckboxSelectedBg:       [ 0.26, 0.59, 0.98, 1.00  ]
 SliderGrab:               [ 0.24, 0.52, 0.88, 1.00  ]
 SliderGrabActive:         [ 0.26, 0.59, 0.98, 1.00  ]
 Button:                   [ 0.26, 0.59, 0.98, 0.40  ]
@@ -46,11 +47,14 @@ SeparatorActive:          [ 0.10, 0.40, 0.75, 1.00  ]
 ResizeGrip:               [ 0.26, 0.59, 0.98, 0.20  ]
 ResizeGripHovered:        [ 0.26, 0.59, 0.98, 0.67  ]
 ResizeGripActive:         [ 0.26, 0.59, 0.98, 0.95  ]
+InputTextCursor:          [ 1.00, 1.00, 1.00, 1.00  ]
 Tab:                      [ 0.336, 0.336, 0.684, 0.786 ]
 TabHovered:               [ 0.26, 0.59, 0.98, 0.80  ]
 TabSelected:              [ 0.336, 0.336, 0.684, 0.786 ]
+TabSelectedOverline:      [ 0.26, 0.59, 0.98, 1.00  ]
 TabDimmed:                [ 0.336, 0.336, 0.684, 0.786 ]
 TabDimmedSelected:        [ 0.336, 0.336, 0.684, 0.786 ]
+TabDimmedSelectedOverline: [ 0.50, 0.50, 0.50, 1.00  ]
 DockingPreview:           [ 0.336, 0.336, 0.684, 0.786 ]
 DockingEmptyBg:           [ 0.20, 0.20, 0.20, 1.00  ]
 PlotLines:                [ 0.61, 0.61, 0.61, 1.00  ]
@@ -62,19 +66,28 @@ TableBorderStrong:        [ 0.31, 0.31, 0.35, 1.00  ]
 TableBorderLight:         [ 0.23, 0.23, 0.25, 1.00  ]
 TableRowBg:               [ 0.00, 0.00, 0.00, 0.00  ]
 TableRowBgAlt:            [ 1.00, 1.00, 1.00, 0.06  ]
+TextLink:                 [ 0.26, 0.59, 0.98, 1.00  ]
 TextSelectedBg:           [ 0.26, 0.59, 0.98, 0.35  ]
+TreeLines:                [ 0.43, 0.43, 0.50, 0.50  ]
 DragDropTarget:           [ 1.00, 1.00, 0.00, 0.90  ]
+DragDropTargetBg:         [ 0.00, 0.00, 0.00, 0.00  ]
+UnsavedMarker:            [ 1.00, 1.00, 1.00, 1.00  ]
 NavCursor:                [ 0.26, 0.59, 0.98, 1.00  ]
 NavWindowingHighlight:    [ 1.00, 1.00, 1.00, 0.70  ]
 NavWindowingDimBg:        [ 0.80, 0.80, 0.80, 0.20  ]
 ModalWindowDimBg:         [ 0.80, 0.80, 0.80, 0.35  ]
+FontSizeBase:             13
+FontScaleMain:            1
+FontScaleDpi:             1
 Alpha:                    1
 DisabledAlpha:            0.6
 WindowPadding:            [ 8, 8 ]
 WindowRounding:           0
 WindowBorderSize:         1
+WindowBorderHoverPadding: 4
 WindowMinSize:            [ 32, 32 ]
 WindowTitleAlign:         [ 0, 0.5 ]
+WindowMenuButtonPosition: -1
 ChildRounding:            0
 ChildBorderSize:          1
 PopupRounding:            0
@@ -86,17 +99,58 @@ ItemSpacing:              [ 8, 4 ]
 ItemInnerSpacing:         [ 4, 4 ]
 IndentSpacing:            21
 CellPadding:              [ 4, 2 ]
+TouchExtraPadding:        [ 0, 0 ]
+ColumnsMinSpacing:        6
 ScrollbarSize:            14
 ScrollbarRounding:        9
+ScrollbarPadding:         0
 GrabMinSize:              12
 GrabRounding:             0
+LogSliderDeadzone:        4
+ImageRounding:            0
+ImageBorderSize:          0
 TabRounding:              4
+TabBorderSize:            0
+TabMinWidthBase:          0
+TabMinWidthShrink:        0
+TabCloseButtonMinWidthSelected: -1
+TabCloseButtonMinWidthUnselected: -1
+TabBarBorderSize:         1
+TabBarOverlineSize:       2
+TableAngledHeadersAngle:  35
+TableAngledHeadersTextAlign: [ 0.5, 0.0 ]
+TreeLinesFlags:           0
+TreeLinesSize:            1
+TreeLinesRounding:        0
+MenuItemRounding:         0
+SelectableRounding:       0
+DragDropTargetRounding:   0
+DragDropTargetBorderSize: 1
+DragDropTargetPadding:    [ 0, 0 ]
+ColorMarkerSize:          1
+ColorButtonPosition:      1
 ButtonTextAlign:          [ 0.5, 0.5 ]
 SelectableTextAlign:      [ 0, 0 ]
+InputTextCursorSize:      1
+SeparatorSize:            1
 SeparatorTextBorderSize:  3
 SeparatorTextAlign:       [ 0, 0.5 ]
 SeparatorTextPadding:     [ 20, 3 ]
+DisplayWindowPadding:     [ 19, 19 ]
+DisplaySafeAreaPadding:   [ 3, 3 ]
+DockingNodeHasCloseButton: true
 DockingSeparatorSize:     2
+MouseCursorScale:         1
+AntiAliasedLines:         true
+AntiAliasedLinesUseTex:   true
+AntiAliasedFill:          true
+CurveTessellationTol:     1.25
+CircleTessellationMaxError: 0.3
+HoverStationaryDelay:     0.15
+HoverDelayShort:          0.15
+HoverDelayNormal:         0.4
+HoverFlagsForTooltipMouse: 0
+HoverFlagsForTooltipNav:  0
 DestructiveColor:         [ 0.753, 0.110, 0.157, 1.0 ]
 DestructiveColorActive:   [ 0.972, 0.894, 0.360, 1.0 ]
 SuccessColor:             [ 0.149, 0.625, 0.412, 1.0 ]
