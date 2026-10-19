@@ -19,7 +19,7 @@ To export symbols out of a DLL, define the `MLS_EXPORT_LIBRARY` macro, and when 
 ## API
 The `UTheme.hpp` header defines the `Theme` class. It has the following member functions:
 
-1. `load` - Given a string that points to a file location, loads the file. Returns 0 on success and -1 when the file cannot be read
+1. `load` - Given a string that points to a file location, loads the file. Returns 0 on success and -1 when the file cannot be read or does not contain a theme map
 1. `save` - Given a string that points to a file location, saves the current style to the specified file. Returns 0 on success and -1 when the file cannot be written
 1. `showThemeEditor` - Renders a window that you can use to modify the current style. Takes a `bOpen` argument for the close button on the window
 1. `showThemeEditorInline` - Renders the contents of the function above, without the window

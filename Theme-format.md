@@ -2,7 +2,7 @@ The theme format is a simple YAML file that uses truncated names from the dear i
 The name and type conversion uses the following algorithm:
 
 1. Remove prefixes from the enum member, like `ImGuiStyleVar_` and `ImGuiCol_`
-1. Set the value to its type, colours use arrays with 4 members, style variables can be floats or arrays with 2 members
+1. Set the value to its type, colours use arrays with 4 members, style variables can be floats, integers, booleans or arrays with 2 members
 
 It also has optional variables for semantic colours like Warning, Success and Destructive colours.
 
@@ -48,8 +48,8 @@ ResizeGrip:               [ 0.26, 0.59, 0.98, 0.20  ]
 ResizeGripHovered:        [ 0.26, 0.59, 0.98, 0.67  ]
 ResizeGripActive:         [ 0.26, 0.59, 0.98, 0.95  ]
 InputTextCursor:          [ 1.00, 1.00, 1.00, 1.00  ]
-Tab:                      [ 0.336, 0.336, 0.684, 0.786 ]
 TabHovered:               [ 0.26, 0.59, 0.98, 0.80  ]
+Tab:                      [ 0.336, 0.336, 0.684, 0.786 ]
 TabSelected:              [ 0.336, 0.336, 0.684, 0.786 ]
 TabSelectedOverline:      [ 0.26, 0.59, 0.98, 1.00  ]
 TabDimmed:                [ 0.336, 0.336, 0.684, 0.786 ]
@@ -97,9 +97,9 @@ FrameRounding:            0
 FrameBorderSize:          0
 ItemSpacing:              [ 8, 4 ]
 ItemInnerSpacing:         [ 4, 4 ]
-IndentSpacing:            21
 CellPadding:              [ 4, 2 ]
 TouchExtraPadding:        [ 0, 0 ]
+IndentSpacing:            21
 ColumnsMinSpacing:        6
 ScrollbarSize:            14
 ScrollbarRounding:        9
@@ -117,16 +117,16 @@ TabCloseButtonMinWidthSelected: -1
 TabCloseButtonMinWidthUnselected: -1
 TabBarBorderSize:         1
 TabBarOverlineSize:       2
-TableAngledHeadersAngle:  35
+TableAngledHeadersAngle:  0.6109
 TableAngledHeadersTextAlign: [ 0.5, 0.0 ]
-TreeLinesFlags:           0
+TreeLinesFlags:           262144
 TreeLinesSize:            1
 TreeLinesRounding:        0
 MenuItemRounding:         0
 SelectableRounding:       0
 DragDropTargetRounding:   0
 DragDropTargetBorderSize: 1
-DragDropTargetPadding:    [ 0, 0 ]
+DragDropTargetPadding:    0
 ColorMarkerSize:          1
 ColorButtonPosition:      1
 ButtonTextAlign:          [ 0.5, 0.5 ]
@@ -142,9 +142,9 @@ DockingNodeHasCloseButton: true
 DockingSeparatorSize:     2
 MouseCursorScale:         1
 AntiAliasedLines:         true
-AntiAliasedLinesUseTex:   true
+AntiAliasedLineEnds:      false
 AntiAliasedFill:          true
-CurveTessellationTol:     1.25
+CurveTessellationMaxError: 1.12
 CircleTessellationMaxError: 0.3
 HoverStationaryDelay:     0.15
 HoverDelayShort:          0.15
